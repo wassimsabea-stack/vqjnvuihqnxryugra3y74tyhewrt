@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SANcotec - Premium Cleaning Services Dubai | Professional Cleaning Solutions</title>
+    <meta name="description" content="essional cleaning services in Dubai starting from 35 AED. Residential & commercial cleaning with flexible booking. Call +971 547547544.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #059669 0%, #047857 20%, #3b82f6 40%, #10b981 60%, #34d399 80%, #6ee7b7 100%);
+            position: relative;
+        }
+        
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.4) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.4) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 20%, rgba(5, 150, 105, 0.3) 0%, transparent 50%),
+                        radial-gradient(circle at 60% 70%, rgba(34, 197, 94, 0.3) 0%, transparent 50%);
+            animation: gradientShift 10s ease-in-out infinite;
+        }
+        
+        @keyframes gradientShift {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .premium-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.85));
+            backdrop-filter: blur(20px);
+        }
+        
+        /* Keep phone numbers left-aligned in RTL mode */
+        [dir="rtl"] .phone-number {
+            direction: ltr;
+            text-align: left;
+            unicode-bidi: embed;
+        }
+        
+        /* Ensure WhatsApp links work on mobile */
+        .whatsapp-link {
+            text-decoration: none;
+        }
+        
+        .premium-card {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .premium-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.6s;
+        }
+        
+        .premium-card:hover::before {
+            left: 100%;
+        }
+        
+        .premium-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
+        }
+        
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #ffffff, #f8fafc);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.1), transparent);
+            transition: left 0.6s;
+        }
+        
+        .service-card:hover::before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        .floating {
+            animation: floating 4s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-10px) rotate(1deg); }
+            50% { transform: translateY(-20px) rotate(0deg); }
+            75% { transform: translateY(-10px) rotate(-1deg); }
+        }
+        
+        .slide-in {
+            animation: slideIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        .price-badge {
+            background: linear-gradient(135deg, #f59e0b, #ef4444, #dc2626);
+            background-size: 200% 200%;
+            animation: gradientMove 3s ease infinite;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .price-badge::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes shimmer {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @keyframes shine {
+            0% {
+                transform: translateX(-150%) rotate(45deg);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateX(150%) rotate(45deg);
+                opacity: 0;
+            }
+        }
+        
+        .premium-gradient {
+            background: linear-gradient(135deg, #f8fafc, #e2e8f0, #cbd5e1);
+            background-size: 200% 200%;
+            animation: gradientShift 8s ease-in-out infinite;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, #059669, #3b82f6, #047857, #10b981, #34d399);
+            background-size: 200% 200%;
+            animation: gradientMove 6s ease infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-scrolled {
+            background: rgba(5, 150, 105, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+        }
+        
+        .luxury-border {
+            border: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, #059669, #3b82f6, #10b981, #34d399) border-box;
+        }
+        
+        .premium-button {
+            background: linear-gradient(135deg, #059669, #047857);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .premium-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .premium-button:hover::before {
+            left: 100%;
+        }
+        
+        .premium-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.4);
+        }
+        
+        .stats-counter {
+            background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .luxury-text {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .card-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card-shine::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+            transform: rotate(45deg);
+            transition: all 0.6s;
+            opacity: 0;
+        }
+        
+        .card-shine:hover::after {
+            animation: shine 0.6s ease-in-out;
+        }
+        
+        .carousel-container {
+            position: relative;
+            background: radial-gradient(circle at top, rgba(15, 118, 110, 0.18), transparent 60%), #020617;
+        }
+        
+        .carousel-slide {
+            position: relative;
+        }
+        
+        .carousel-slide img {
+            filter: saturate(1.05) contrast(1.02);
+        }
+        
+        .carousel-overlay {
+            background: linear-gradient(to top, rgba(15, 23, 42, 0.94), transparent);
+        }
+        
+        /* Mobile Optimizations */
+        @media (max-width: 768px) {
+            .hero-gradient {
+                padding: 6rem 0 2rem 0;
+            }
+            
+            .slide-in {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+            
+            .service-card {
+                transform: none !important;
+                margin-bottom: 1rem;
+            }
+            
+            .service-card:hover {
+                transform: translateY(-5px) !important;
+            }
+            
+            .floating {
+                animation: none;
+            }
+            
+            h1 {
+                font-size: 2.5rem !important;
+                line-height: 1.2;
+            }
+            
+            .text-3xl {
+                font-size: 1.5rem !important;
+            }
+            
+            .text-5xl {
+                font-size: 2rem !important;
+            }
+            
+            .text-6xl {
+                font-size: 2.5rem !important;
+            }
+            
+            .text-7xl {
+                font-size: 3rem !important;
+            }
+            
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            .premium-card {
+                padding: 1.5rem !important;
+            }
+            
+            .stats-counter {
+                padding: 0.75rem !important;
+            }
+            
+            .carousel-slide img {
+                height: 260px !important;
+            }
+        }
+        
+        /* Touch-friendly buttons */
+        button, a {
+            min-height: 44px;
+            min-width: 44px;
+            touch-action: manipulation;
+        }
+        
+        /* Smooth scrolling for mobile */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Prevent zoom on input focus */
+        input, textarea, select {
+            font-size: 16px !important;
+        }
+        
+        /* Mobile menu improvements */
+        #mobileMenu {
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        /* Hide Google Translate elements */
+        .goog-te-banner-frame {display: none !important;}
+        .goog-te-gadget {display: none !important;}
+        .goog-te-combo {display: none !important;}
+        .goog-te-spinner {display: none !important;}
+        .goog-te-spinner-pos {display: none !important;}
+        .goog-te-balloon-frame {display: none !important;}
+        .goog-te-balloon {display: none !important;}
+        #google_translate_element {display: none !important;}
+        
+        /* Custom translation loading indicator */
+        .translation-loading {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(5, 150, 105, 0.95);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            z-index: 9999;
+            font-size: 18px;
+            font-weight: 600;
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 glass-effect text-white transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-white p-1.5 rounded-full shadow-md overflow-hidden">
+                        <img src="https://i.postimg.cc/wjYMQfBG/Whats-App-Image-2025-09-15-at-9-32-27-PM-(1).png" 
+                             alt="SANcotec Logo" 
+                             class="w-9 h-9 object-contain">
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold luxury-text" data-translate="company-name">SANcotec</span>
+                        <p class="text-xs text-green-100 font-medium" data-translate="tagline">Premium Cleaning Dubai</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-green-200 transition font-medium" data-translate="nav-home">Home</a>
+                    <a href="#preview" class="hover:text-green-200 transition font-medium" data-translate="nav-preview">Preview</a>
+                    <a href="#pricing" class="hover:text-green-200 transition font-medium" data-translate="nav-pricing">Pricing</a>
+                    <a href="#services" class="hover:text-green-200 transition font-medium" data-translate="nav-services">Services</a>
+                    <a href="#about" class="hover:text-green-200 transition font-medium" data-translate="nav-about">About</a>
+                    <a href="#contact" class="hover:text-green-200 transition font-medium" data-translate="nav-contact">Contact</a>
+                    <a href="tel:+971547547544" class="premium-button px-6 py-3 rounded-xl font-semibold text-white">
+                        <i class="fas fa-phone mr-2"></i><span data-translate="call-now">Call Now</span>
+                    </a>
+                    <a href="https://wa.me/971547547544?text=Hello%20SANcotec!%20I%20need%20cleaning%20service" target="_blank" class="whatsapp-link bg-green-500 px-6 py-3 rounded-xl font-semibold text-white hover:bg-green-600 transition">
+                        <i class="fab fa-whatsapp mr-2"></i><span data-translate="whatsapp">WhatsApp</span>
+                    </a>
+                    <div class="relative">
+                        <button id="languageToggle" class="bg-white bg-opacity-20 px-4 py-3 rounded-xl font-semibold text-white hover:bg-opacity-30 transition">
+                            <i class="fas fa-globe mr-2"></i>
+                            <span id="currentLang">EN</span>
+                        </button>
+                        <div id="languageMenu" class="hidden absolute right-0 mt-2 w-32 bg-white rounded-xl shadow-xl overflow-hidden">
+                            <button onclick="changeLanguage('en')" class="w-full px-4 py-3 text-left hover:bg-gray-100 text-gray-800 font-medium">
+                                <i class="fas fa-flag-usa mr-2"></i><span data-translate="english">English</span>
+                            </button>
+                            <button onclick="changeLanguage('ar')" class="w-full px-4 py-3 text-left hover:bg-gray-100 text-gray-800 font-medium">
+                                <i class="fas fa-moon mr-2"></i><span data-translate="arabic">العربية</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-green-700 text-white">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#home" class="block hover:text-green-200">Home</a>
+                <a href="#preview" class="block hover:text-green-200">Preview</a>
+                <a href="#pricing" class="block hover:text-green-200">Pricing</a>
+                <a href="#services" class="block hover:text-green-200">Services</a>
+                <a href="#about" class="block hover:text-green-200">About</a>
+                <a href="#contact" class="block hover:text-green-200">Contact</a>
+                <a href="tel:+971547547544" class="premium-button px-6 py-3 rounded-xl font-semibold text-white text-center">
+                    <i class="fas fa-phone mr-2"></i>Call Now
+                </a>
+                <a href="https://wa.me/971547547544?text=Hello%20SANcotec!%20I%20need%20cleaning%20service" target="_blank" class="whatsapp-link bg-green-500 px-6 py-3 rounded-xl font-semibold text-white text-center hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                </a>
+                <button onclick="toggleMobileLanguageMenu()" class="bg-white bg-opacity-20 px-6 py-3 rounded-xl font-semibold text-white hover:bg-opacity-30 transition text-center">
+                    <i class="fas fa-globe mr-2"></i><span id="mobileCurrentLang">EN</span>
+                </button>
+                <div id="mobileLanguageMenu" class="hidden space-y-2 mt-2">
+                    <button onclick="changeLanguage('en'); closeMobileLanguageMenu();" class="w-full bg-white bg-opacity-10 px-4 py-2 rounded-lg text-left hover:bg-opacity-20 text-white font-medium">
+                        <i class="fas fa-flag-usa mr-2"></i>English
+                    </button>
+                    <button onclick="changeLanguage('ar'); closeMobileLanguageMenu();" class="w-full bg-white bg-opacity-10 px-4 py-2 rounded-lg text-left hover:bg-opacity-20 text-white font-medium">
+                        <i class="fas fa-flag mr-2"></i>العربية
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center text-white pt-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="slide-in">
+                    <div class="inline-flex items-center space-x-2 bg-gradient-to-r from-yellow-400 to-orange-500 text-gray-900 px-6 py-3 rounded-full font-semibold mb-6 luxury-border">
+                        <i class="fas fa-star"></i>
+                        <span data-translate="starting-price">Starting from 35 AED/hour</span>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight luxury-text" data-translate="hero-title">
+                        Professional Cleaning Services in Dubai
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-green-100 leading-relaxed" data-translate="hero-subtitle">
+                        Transform your space with our premium cleaning solutions. Trusted by thousands of homes and businesses across Dubai.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <!-- Mobile WhatsApp button (hidden on desktop) -->
+                        <a href="https://wa.me/971547547544?text=Hello%20SANcotec!%20I%20need%20cleaning%20service" target="_blank" class="whatsapp-link md:hidden bg-green-500 text-white px-8 py-4 rounded-xl font-semibold hover:bg-green-600 transition transform hover:scale-105 shadow-xl glow-effect">
+                            <i class="fab fa-whatsapp mr-2"></i><span data-translate="book-now">Book Now</span>
+                        </a>
+                        <!-- Desktop Book Now button (hidden on mobile) -->
+                        <button onclick="scrollToContact()" class="hidden md:block bg-white text-green-600 px-8 py-4 rounded-xl font-semibold hover:bg-green-50 transition transform hover:scale-105 shadow-xl glow-effect">
+                            <i class="fas fa-calendar-check mr-2"></i><span data-translate="book-now">Book Now</span>
+                        </button>
+                        <a href="tel:+971547547544" class="border-2 border-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-green-600 transition text-center">
+                            <i class="fas fa-phone mr-2"></i><span class="phone-number">+971 547547544</span>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <div class="stats-counter p-4 rounded-xl backdrop-blur">
+                                <p class="text-3xl font-bold luxury-text" data-translate="available-247">24/7</p>
+                                <p class="text-green-200" data-translate="available">Available</p>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <div class="stats-counter p-4 rounded-xl backdrop-blur">
+                                <p class="text-3xl font-bold luxury-text" data-translate="rating">4.9★</p>
+                                <p class="text-green-200" data-translate="rating-text">Rating</p>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <div class="stats-counter p-4 rounded-xl backdrop-blur">
+                                <p class="text-3xl font-bold luxury-text" data-translate="clients">10K+</p>
+                                <p class="text-green-200" data-translate="clients-text">Clients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating">
+                    <div class="premium-card rounded-3xl p-8 bg-white/95 text-gray-900 shadow-2xl max-w-md mx-auto">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="flex items-center space-x-3">
+                                <div class="bg-green-100 text-green-700 w-10 h-10 rounded-2xl flex items-center justify-center">
+                                    <i class="fas fa-broom text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-gray-500 uppercase tracking-[0.2em]" data-translate="instant-booking">Instant Booking</p>
+                                    <p class="font-bold text-lg text-gray-900" data-translate="same-day">Same‑day cleaning available</p>
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center text-xs font-semibold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                <i class="fas fa-shield-alt mr-1"></i> <span data-translate="verified">Verified</span>
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-6 text-center">
+                            <div>
+                                <p class="text-2xl font-bold text-gray-900">35 AED</p>
+                                <p class="text-xs text-gray-500" data-translate="per-hour">per hour</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-gray-900">2 hrs</p>
+                                <p class="text-xs text-gray-500" data-translate="minimum">minimum</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-gray-900">24/7</p>
+                                <p class="text-xs text-gray-500" data-translate="service">service</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-sm text-gray-600">
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-emerald-500 mr-2"></i>
+                                <span data-translate="licensed">Licensed & insured professional cleaners</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-emerald-500 mr-2"></i>
+                                <span data-translate="no-hidden-fees">No hidden fees, transparent pricing</span>
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-check-circle text-emerald-500 mr-2"></i>
+                                <span data-translate="residential-commercial">Residential & commercial properties across Dubai</span>
+                            </li>
+                        </ul>
+                        <div class="flex items-center justify-between text-xs text-gray-500 border-t pt-4 border-gray-200">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-lock text-emerald-500"></i>
+                                <span data-translate="secure-booking">Secure WhatsApp confirmation</span>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-clock text-emerald-500"></i>
+                                <span data-translate="quick-reply">Reply in under 5 minutes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Section -->
+    <section id="preview" class="py-20 bg-slate-950 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <p class="text-sm font-semibold tracking-[0.3em] uppercase text-emerald-300 mb-3" data-translate="visual-results">Visual Results</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient" data-translate="work-preview">Our Work Preview</h2>
+                <p class="text-xl text-slate-300 max-w-2xl mx-auto" data-translate="preview-description">A cinematic look at the real transformations we deliver for homes and businesses across Dubai.</p>
+            </div>
+            
+            <!-- Carousel Container -->
+            <div class="relative max-w-6xl mx-auto luxury-border rounded-[26px] p-1 shadow-2xl">
+                <div class="carousel-container overflow-hidden rounded-2xl shadow-inner">
+                    <div class="carousel-track flex transition-transform duration-500 ease-in-out">
+                        <!-- Slide 1 - Your Original Image -->
+                        <div class="carousel-slide min-w-full">
+                            <img src="https://i.postimg.cc/ncX175DF/1772306887681-01fcc042-4dc1-4123-b15b-3874b2731d04.png" 
+                                 alt="Professional Cleaning Service" 
+                                 class="w-full h-[280px] md:h-[480px] lg:h-[600px] object-cover">
+                            <div class="carousel-overlay absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                                <p class="text-xs sm:text-sm font-semibold text-emerald-200 uppercase tracking-[0.25em] mb-1 flex items-center gap-2">
+                                    <i class="fas fa-magic text-emerald-300"></i>
+                                    <span data-translate="deep-clean">Professional Deep Cleaning</span>
+                                </p>
+                                <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2" data-translate="deep-clean">Professional Deep Cleaning</h3>
+                                <p class="text-gray-200 text-sm sm:text-lg max-w-xl" data-translate="deep-clean-desc">Transforming high-traffic spaces into spotless, healthy environments with meticulous attention to detail.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 - Your New Image -->
+                        <div class="carousel-slide min-w-full">
+                            <img src="https://i.postimg.cc/44WDXmt7/image.png" 
+                                 alt="Professional Cleaning Work" 
+                                 class="w-full h-[280px] md:h-[480px] lg:h-[600px] object-cover">
+                            <div class="carousel-overlay absolute inset-x-0 bottom-0 p-6 sm:p-8">
+                                <p class="text-xs sm:text-sm font-semibold text-emerald-200 uppercase tracking-[0.25em] mb-1 flex items-center gap-2">
+                                    <i class="fas fa-spray-can-sparkles text-emerald-300"></i>
+                                    <span data-translate="expert-results">Expert Cleaning Results</span>
+                                </p>
+                                <h3 class="text-2xl sm:text-3xl font-bold text-white mb-2" data-translate="expert-results">Expert Cleaning Results</h3>
+                                <p class="text-gray-200 text-sm sm:text-lg max-w-xl" data-translate="expert-results-desc">Polished, hotel-standard finishes that leave every surface fresh, bright, and ready to impress.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Controls -->
+                <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110">
+                    <i class="fas fa-chevron-left text-xl"></i>
+                </button>
+                <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-3 rounded-full shadow-lg transition-all duration-300 hover:scale-110">
+                    <i class="fas fa-chevron-right text-xl"></i>
+                </button>
+                
+                <!-- Carousel Indicators -->
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="carousel-indicator w-3 h-3 bg-green-600 rounded-full transition-all duration-300" data-slide="0"></button>
+                    <button class="carousel-indicator w-3 h-3 bg-gray-300 rounded-full transition-all duration-300" data-slide="1"></button>
+                </div>
+            </div>
+            
+            <!-- Preview Stats -->
+            <div class="grid md:grid-cols-4 gap-6 mt-16">
+                <div class="text-center p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-xl shadow-xl">
+                    <div class="flex justify-center mb-3">
+                        <div class="w-10 h-10 rounded-full bg-white/80 flex items-center justify-center shadow">
+                            <i class="fas fa-briefcase text-green-600"></i>
+                        </div>
+                    </div>
+                    <div class="text-4xl font-bold text-green-600 mb-2" data-translate="projects-completed">500+</div>
+                    <div class="text-gray-700 font-medium" data-translate="projects-completed-text">Projects Completed</div>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl shadow-xl">
+                    <div class="flex justify-center mb-3">
+                        <div class="w-10 h-10 rounded-full bg-white/80 flex items-center justify-center shadow">
+                            <i class="fas fa-thumbs-up text-blue-600"></i>
+                        </div>
+                    </div>
+                    <div class="text-4xl font-bold text-blue-600 mb-2" data-translate="client-satisfaction">98%</div>
+                    <div class="text-gray-700 font-medium" data-translate="client-satisfaction-text">Client Satisfaction</div>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl shadow-xl">
+                    <div class="flex justify-center mb-3">
+                        <div class="w-10 h-10 rounded-full bg-white/80 flex items-center justify-center shadow">
+                            <i class="fas fa-clock text-purple-600"></i>
+                        </div>
+                    </div>
+                    <div class="text-4xl font-bold text-purple-600 mb-2" data-translate="service-available">24/7</div>
+                    <div class="text-gray-700 font-medium" data-translate="service-available-text">Service Available</div>
+                </div>
+                <div class="text-center p-6 bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl shadow-xl">
+                    <div class="flex justify-center mb-3">
+                        <div class="w-10 h-10 rounded-full bg-white/80 flex items-center justify-center shadow">
+                            <i class="fas fa-star text-yellow-500"></i>
+                        </div>
+                    </div>
+                    <div class="text-4xl font-bold text-yellow-600 mb-2" data-translate="average-rating">5★</div>
+                    <div class="text-gray-700 font-medium" data-translate="average-rating-text">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-bold mb-6 text-gradient" data-translate="transparent-pricing">Transparent Pricing</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-translate="pricing-description">No hidden fees. Quality service at competitive rates. Choose the perfect plan for your needs.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="premium-card p-10 rounded-3xl relative card-shine">
+                    <div class="absolute -top-6 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-8 py-3 rounded-full text-lg font-bold shadow-lg" data-translate="without-materials">
+                            Without Materials
+                        </span>
+                    </div>
+                    <div class="text-center mb-8 mt-8">
+                        <p class="text-6xl font-bold text-gray-800 mb-2">35 AED</p>
+                        <p class="text-xl text-gray-600" data-translate="per-hour">per hour</p>
+                        <div class="mt-4 inline-block bg-blue-100 text-blue-700 px-4 py-2 rounded-full font-semibold">
+                            <i class="fas fa-clock mr-2"></i><span data-translate="minimum">2 hours minimum</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="professional-equipment">Professional cleaning equipment</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="trained-staff">Trained cleaning staff</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="minimum">2-hour minimum booking</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="flexible-scheduling">Flexible scheduling</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="same-day-service">Same day service available</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToContact('Residential Cleaning', 'Without Materials • 35 AED/hour')" class="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:from-blue-600 hover:to-blue-700 transition transform hover:scale-105 shadow-lg">
+                        <span data-translate="book-without-materials">Book Without Materials</span>
+                    </button>
+                </div>
+                
+                <div class="premium-card p-10 rounded-3xl relative card-shine border-2 border-orange-200">
+                    <div class="absolute -top-6 left-1/2 transform -translate-x-1/2">
+                        <span class="price-badge text-white px-8 py-3 rounded-full text-lg font-bold shadow-lg" data-translate="with-materials">
+                            With Materials
+                        </span>
+                    </div>
+                    <div class="text-center mb-4">
+                        <div class="inline-flex items-center space-x-2 bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-semibold mb-4">
+                            <i class="fas fa-clock"></i>
+                            <span data-translate="minimum">2 Hours Minimum</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-gray-800 mb-2" data-translate="with-materials">With Materials</h3>
+                        <div class="text-5xl font-bold text-orange-600 mb-4">40 AED<span class="text-xl text-gray-500">/hour</span></div>
+                        <p class="text-gray-600" data-translate="complete-cleaning">Complete cleaning solution with supplies</p>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="all-equipment">All equipment included</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="premium-materials">Premium cleaning materials</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="minimum">2-hour minimum booking</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="eco-friendly">Eco-friendly products</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="priority-scheduling">Priority scheduling</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToContact('Residential Cleaning', 'With Materials • 40 AED/hour')" class="w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white py-4 rounded-xl font-bold text-lg hover:from-orange-600 hover:to-orange-700 transition transform hover:scale-105 shadow-lg">
+                        <span data-translate="book-with-materials">Book With Materials</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center mt-16">
+                <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 p-8 rounded-2xl max-w-4xl mx-auto">
+                    <div class="flex items-center justify-center space-x-4 mb-4">
+                        <i class="fas fa-info-circle text-blue-600 text-2xl"></i>
+                        <h3 class="text-xl font-bold text-gray-800" data-translate="booking-requirements">Booking Requirements</h3>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 text-left">
+                        <div class="flex items-start space-x-3">
+                            <div class="bg-blue-100 p-2 rounded-full mt-1">
+                                <i class="fas fa-broom text-blue-600 text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800" data-translate="without-materials">Without Materials</p>
+                                <p class="text-gray-600" data-translate="without-materials-desc">2-hour minimum booking at 35 AED/hour</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="bg-orange-100 p-2 rounded-full mt-1">
+                                <i class="fas fa-spray-can text-orange-600 text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800" data-translate="with-materials">With Materials</p>
+                                <p class="text-gray-600" data-translate="with-materials-desc">2-hour minimum booking at 40 AED/hour</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl font-bold mb-6 text-gradient" data-translate="our-services">Our Premium Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto" data-translate="services-description">Comprehensive cleaning solutions tailored to your specific needs with unmatched quality and attention to detail.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card premium-card p-10 rounded-3xl card-shine">
+                    <div class="bg-gradient-to-br from-blue-400 to-blue-600 w-20 h-20 rounded-2xl flex items-center justify-center mb-8 shadow-lg">
+                        <i class="fas fa-home text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800" data-translate="residential-cleaning">Residential Cleaning</h3>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed" data-translate="residential-desc">Complete home cleaning solutions including deep cleaning, regular maintenance, and move-in/move-out services.</p>
+                    <ul class="space-y-3 text-gray-600 mb-8">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-blue-500 mr-3 text-xl"></i>
+                            <span data-translate="deep-cleaning">Deep Cleaning</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-blue-500 mr-3 text-xl"></i>
+                            <span data-translate="kitchen-bathroom">Kitchen & Bathroom</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-blue-500 mr-3 text-xl"></i>
+                            <span data-translate="carpet-upholstery">Carpet & Upholstery</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-blue-500 mr-3 text-xl"></i>
+                            <span data-translate="window-cleaning">Window Cleaning</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToContact('Residential Cleaning')" class="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-3 rounded-xl font-semibold hover:from-blue-600 hover:to-blue-700 transition">
+                        <span data-translate="book-residential">Book Residential Service</span>
+                    </button>
+                </div>
+                <div class="service-card premium-card p-10 rounded-3xl card-shine">
+                    <div class="bg-gradient-to-br from-green-400 to-green-600 w-20 h-20 rounded-2xl flex items-center justify-center mb-8 shadow-lg">
+                        <i class="fas fa-building text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800" data-translate="commercial-cleaning">Commercial Cleaning</h3>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed" data-translate="commercial-desc">Professional office and commercial space cleaning tailored to your business needs and schedule.</p>
+                    <ul class="space-y-3 text-gray-600 mb-8">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="office-cleaning">Office Cleaning</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="retail-spaces">Retail Spaces</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="post-construction">Post-Construction</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check-circle text-green-500 mr-3 text-xl"></i>
+                            <span data-translate="industrial-cleaning">Industrial Cleaning</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToContact('Commercial Cleaning')" class="w-full bg-gradient-to-r from-green-500 to-green-600 text-white py-4 rounded-xl font-bold text-lg hover:from-green-600 hover:to-green-700 transition transform hover:scale-105 shadow-lg">
+                        <span data-translate="book-commercial">Book Commercial Service</span>
+                    </button>
+                </div>
+                <div class="service-card premium-card p-10 rounded-3xl card-shine">
+                    <div class="bg-gradient-to-br from-purple-400 to-purple-600 w-20 h-20 rounded-2xl flex items-center justify-center mb-8 shadow-lg">
+                        <i class="fas fa-star text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-6 text-gray-800" data-translate="specialized-services">Specialized Services</h3>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed" data-translate="specialized-desc">Specialized cleaning solutions including pest control, disinfection, and maintenance services.</p>
+                    <ul class="space-y-3 text-gray-600 mb-8">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-purple-500 mr-3 text-xl"></i>
+                            <span data-translate="pest-control">Pest Control</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-purple-500 mr-3 text-xl"></i>
+                            <span data-translate="disinfection">Disinfection</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-purple-500 mr-3 text-xl"></i>
+                            <span data-translate="floor-polishing">Floor Polishing</span>
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-check text-purple-500 mr-3 text-xl"></i>
+                            <span data-translate="facade-cleaning">Facade Cleaning</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToContact('Specialized Services')" class="w-full bg-gradient-to-r from-purple-500 to-purple-600 text-white py-3 rounded-xl font-semibold hover:from-purple-600 hover:to-purple-700 transition transform hover:scale-105">
+                        <span data-translate="book-specialized">Book Specialized Service</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="premium-card rounded-2xl p-8 md:p-10 flex items-center justify-center bg-white luxury-border">
+                        <div class="w-52 h-52 md:w-64 md:h-64 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/wjYMQfBG/Whats-App-Image-2025-09-15-at-9-32-27-PM-(1).png" 
+                                 alt="SANcotec Logo" 
+                                 class="w-full h-full object-contain">
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <p class="text-sm font-semibold tracking-[0.3em] uppercase text-emerald-500 mb-3" data-translate="why-choose-us">Why choose us</p>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gradient" data-translate="why-choose-sancotec">Why Choose SANcotec?</h2>
+                    <p class="text-lg text-gray-600 mb-6" data-translate="about-description">
+                        With over 10 years of excellence in Dubai's cleaning industry, SANcotec has built a reputation for quality, reliability, and customer satisfaction.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i class="fas fa-award text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800" data-translate="certified-professionals">Certified Professionals</h4>
+                                <p class="text-gray-600" data-translate="certified-desc">Trained and background-checked cleaning experts</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i class="fas fa-shield-alt text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800" data-translate="fully-insured">Fully Insured</h4>
+                                <p class="text-gray-600" data-translate="insurance-desc">Complete insurance coverage for peace of mind</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i class="fas fa-leaf text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800" data-translate="eco-friendly">Eco-Friendly</h4>
+                                <p class="text-gray-600" data-translate="eco-desc">Green cleaning products safe for your family</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-blue-100 p-3 rounded-full">
+                                <i class="fas fa-clock text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800" data-translate="on-time-service">On-Time Service</h4>
+                                <p class="text-gray-600" data-translate="on-time-desc">Punctual and reliable cleaning services</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-gradient" data-translate="testimonials-title">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600" data-translate="testimonials-desc">Trusted by hundreds of satisfied customers across Dubai</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Exceptional service! My apartment has never been cleaner. The team was professional and thorough. Worth every dirham!"</p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=100&q=80" alt="Client" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-semibold text-gray-800">Sarah Ahmed</p>
+                            <p class="text-gray-600">Dubai Marina</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Reliable and affordable. They've been cleaning our office for 2 years now. Highly recommended for commercial spaces!"</p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Client" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-semibold text-gray-800">Mohammed Rashid</p>
+                            <p class="text-gray-600">Business Bay</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Professional team with attention to detail. They transformed our villa completely. Best cleaning service in Dubai!"</p>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=80" alt="Client" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-semibold text-gray-800">Fatima Al-Mansoori</p>
+                            <p class="text-gray-600">Palm Jumeirah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-green-600 to-green-700 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4" data-translate="contact-title">Get Your Free Quote Today</h2>
+                <p class="text-xl text-green-100" data-translate="contact-subtitle">Contact us for a free consultation and quote</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div>
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="full-name">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="phone-number">Phone Number</label>
+                            <input type="tel" required class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="email">Email</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="service-type">Service Type</label>
+                            <select class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300">
+                                <option data-translate="residential-cleaning">Residential Cleaning</option>
+                                <option data-translate="commercial-cleaning">Commercial Cleaning</option>
+                                <option data-translate="specialized-services">Specialized Services</option>
+                                <option data-translate="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="preferred-datetime">Preferred Date & Time</label>
+                            <input type="datetime-local" class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2" data-translate="message">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-green-300"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-green-600 py-3 rounded-lg font-semibold hover:bg-green-50 transition">
+                            <i class="fas fa-paper-plane mr-2"></i><span data-translate="send-message">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-blur">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i class="fas fa-phone text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg" data-translate="call-us">Call Us</h3>
+                                <p class="text-green-100 text-lg phone-number">+971 547547544</p>
+                                <p class="text-green-200" data-translate="available-247">24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-green-500 bg-opacity-20 p-6 rounded-xl backdrop-blur">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-green-400 p-3 rounded-full">
+                                <i class="fab fa-whatsapp text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">WhatsApp Us</h3>
+                                <a href="https://wa.me/971547547544?text=Hello%20SANcotec!%20I%20need%20cleaning%20service" target="_blank" class="whatsapp-link text-green-100 text-lg hover:text-white transition phone-number">+971 547547544</a>
+                                <p class="text-green-200">Instant Response</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-blur">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i class="fas fa-envelope text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Email</h3>
+                                <p class="text-green-100">shamalalnassim1@gmail.com</p>
+                                <p class="text-green-200">Quick Response</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-blur">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Service Areas</h3>
+                                <p class="text-green-100">All Dubai Emirates</p>
+                                <p class="text-green-200">Residential & Commercial</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white bg-opacity-10 p-6 rounded-xl backdrop-blur">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-white bg-opacity-20 p-3 rounded-full">
+                                <i class="fab fa-instagram text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Instagram</h3>
+                                <p class="text-green-100">@sancotec_dubai</p>
+                                <p class="text-green-200">Follow Us</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-yellow-400 text-gray-900 p-6 rounded-xl">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-yellow-300 p-3 rounded-full">
+                                <i class="fas fa-clock text-gray-900 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">Minimum Booking</h3>
+                                <p class="font-bold">2 Hours for All Services</p>
+                                <p class="text-sm">Starting from 35 AED/hour</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3">
+                        <div class="bg-white p-1 rounded-full shadow-lg overflow-hidden">
+                            <img src="https://i.postimg.cc/wjYMQfBG/Whats-App-Image-2025-09-15-at-9-32-27-PM-(1).png" 
+                                 alt="SANcotec Logo" 
+                                 class="w-10 h-10 object-cover rounded-full">
+                        </div>
+                        <span class="text-2xl font-bold luxury-text">SANcotec</span>
+                    </div>
+                    <p class="text-gray-400">Premium cleaning services in Dubai, delivering excellence and satisfaction since 2014.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Residential Cleaning</li>
+                        <li>Commercial Cleaning</li>
+                        <li>Deep Cleaning</li>
+                        <li>Pest Control</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+971 547547544</li>
+                        <li><i class="fas fa-envelope mr-2"></i>shamalalnassim1@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Dubai, UAE</li>
+                        <li><i class="fab fa-instagram mr-2"></i>@sancotec_dubai</li>
+                    </ul>
+                    <div class="flex justify-center mt-6">
+                        <a href="https://www.instagram.com/sancotec_dubai" target="_blank" class="bg-gradient-to-br from-purple-500 to-pink-500 p-3 rounded-full text-white hover:from-purple-600 hover:to-pink-600 transition transform hover:scale-110">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Sancotec. All rights reserved. | Premium Cleaning Services Dubai | License No: DUB-CLE-2024-001</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (mobileMenu && !mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const target = document.querySelector(targetId);
+                if (target) {
+                    const offsetTop = target.offsetTop - 80; // Account for fixed header
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu if open
+                    if (mobileMenu) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Scroll to Contact Function
+        function scrollToContact(serviceType, planLabel) {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                const offsetTop = contactSection.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+
+                // After scrolling, pre-fill the form to match the selected service/plan
+                setTimeout(function () {
+                    const form = document.getElementById('contactForm');
+                    if (!form) return;
+
+                    const serviceSelect = form.querySelector('select');
+                    const messageField = form.querySelector('textarea');
+                    const nameInput = form.querySelector('input[type="text"]');
+
+                    if (serviceSelect && serviceType) {
+                        serviceSelect.value = serviceType;
+                    }
+
+                    if (messageField && planLabel) {
+                        const currentLang = localStorage.getItem('selectedLanguage') || 'en';
+                        const prefix = currentLang === 'ar' ? 'الخطة المختارة: ' : 'Plan selected: ';
+                        prefix += planLabel + '.\n';
+                        if (!messageField.value || messageField.value.indexOf(prefix) !== 0) {
+                            messageField.value = prefix + (messageField.value || '');
+                        }
+                    }
+
+                    if (nameInput) {
+                        nameInput.focus();
+                    }
+                }, 350);
+            }
+        }
+
+        // Navbar Scroll Effect
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (navbar) {
+                if (scrollTop > 100) {
+                    navbar.classList.add('nav-scrolled');
+                    navbar.classList.remove('glass-effect');
+                } else {
+                    navbar.classList.remove('nav-scrolled');
+                    navbar.classList.add('glass-effect');
+                }
+            }
+            
+            lastScrollTop = scrollTop;
+        });
+
+        // Contact Form Handling
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                try {
+                    const nameInput = this.querySelector('input[type="text"]');
+                    const phoneInput = this.querySelector('input[type="tel"]');
+                    const emailInput = this.querySelector('input[type="email"]');
+                    const serviceSelect = this.querySelector('select');
+                    const datetimeInput = this.querySelector('input[type="datetime-local"]');
+                    const messageField = this.querySelector('textarea');
+
+                    const name = nameInput ? nameInput.value.trim() : '';
+                    const phone = phoneInput ? phoneInput.value.trim() : '';
+                    const email = emailInput ? emailInput.value.trim() : '';
+                    const service = serviceSelect ? serviceSelect.value : '';
+                    const datetime = datetimeInput ? datetimeInput.value : '';
+                    const message = messageField ? messageField.value.trim() : '';
+                    
+                    // Validate required fields
+                    if (!name || !phone || !email) {
+                        const currentLang = localStorage.getItem('selectedLanguage') || 'en';
+                        const errorMsg = currentLang === 'ar' ? 'يرجى ملء جميع الحقول المطلوبة' : 'Please fill in all required fields';
+                        showNotification(errorMsg, 'error');
+                        return;
+                    }
+                    
+                    // Create WhatsApp message
+                    const currentLang = localStorage.getItem('selectedLanguage') || 'en';
+                    const whatsappMessage = currentLang === 'ar' 
+                        ? `مرحباً سانكوتك! أود حجز خدمة التنظيف الخاصة بكم.%0A%0A📋 الاسم: ${name}%0A📞 الهاتف: ${phone}%0A📧 البريد الإلكتروني: ${email}%0A🏠 الخدمة: ${service}%0A📅 التاريخ والوقت المفضل: ${datetime || 'غير محدد'}%0A💬 الرسالة: ${message}`
+                        : `Hello SANcotec! I'd like to book your cleaning service.%0A%0A📋 Name: ${name}%0A📞 Phone: ${phone}%0A📧 Email: ${email}%0A🏠 Service: ${service}%0A📅 Preferred Date & Time: ${datetime || 'Not specified'}%0A💬 Message: ${message}`;
+                    
+                    // Open WhatsApp with pre-filled message
+                    const whatsappUrl = `https://wa.me/971547547544?text=${whatsappMessage}`;
+                    window.open(whatsappUrl, '_blank');
+                    
+                    const successMsg = currentLang === 'ar' ? 'شكراً لك! جاري التوجيه إلى واتساب...' : 'Thank you! Redirecting to WhatsApp...';
+                    showNotification(successMsg, 'success');
+                    this.reset();
+                    
+                } catch (error) {
+                    console.error('Form submission error:', error);
+                    const currentLang = localStorage.getItem('selectedLanguage') || 'en';
+                    const errorMsg = currentLang === 'ar' ? 'حدث خطأ. يرجى المحاولة مرة أخرى.' : 'An error occurred. Please try again.';
+                    showNotification(errorMsg, 'error');
+                }
+            });
+        }
+
+        // Notification System
+        function showNotification(message, type = 'success') {
+            try {
+                // Remove existing notifications
+                const existingNotifications = document.querySelectorAll('.notification-toast');
+                existingNotifications.forEach(notif => notif.remove());
+                
+                const notification = document.createElement('div');
+                notification.className = `notification-toast fixed top-20 right-4 p-4 rounded-lg shadow-lg z-50 transform translate-x-full transition-transform duration-300`;
+                
+                if (type === 'success') {
+                    notification.classList.add('bg-green-500', 'text-white');
+                } else if (type === 'error') {
+                    notification.classList.add('bg-red-500', 'text-white');
+                }
+                
+                notification.innerHTML = `
+                    <div class="flex items-center space-x-3">
+                        <i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle'} text-xl"></i>
+                        <p>${message}</p>
+                    </div>
+                `;
+                
+                document.body.appendChild(notification);
+                
+                // Animate in
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(0)';
+                }, 100);
+                
+                // Remove after 4 seconds
+                setTimeout(() => {
+                    notification.style.transform = 'translateX(100%)';
+                    setTimeout(() => {
+                        if (notification.parentNode) {
+                            document.body.removeChild(notification);
+                        }
+                    }, 300);
+                }, 4000);
+                
+            } catch (error) {
+                console.error('Notification error:', error);
+                alert(message); // Fallback
+            }
+        }
+
+        // Scroll Animations (disabled on mobile for performance)
+        const isMobile = window.innerWidth <= 768;
+        
+        if (!isMobile) {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('slide-in');
+                    }
+                });
+            }, observerOptions);
+
+            document.addEventListener('DOMContentLoaded', () => {
+                const animateElements = document.querySelectorAll('.service-card');
+                animateElements.forEach(el => observer.observe(el));
+            });
+        }
+
+        // Form validation helpers
+        function validateEmail(email) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return re.test(email);
+        }
+
+        function validatePhone(phone) {
+            const re = /^[\+]?[(]?[0-9]{1,4}[)]?[-\s\.]?[(]?[0-9]{1,4}[)]?[-\s\.]?[0-9]{1,9}$/;
+            return re.test(phone);
+        }
+
+        // Add real-time validation
+        document.addEventListener('DOMContentLoaded', () => {
+            const emailInput = document.querySelector('input[type="email"]');
+            const phoneInput = document.querySelector('input[type="tel"]');
+            
+            if (emailInput) {
+                emailInput.addEventListener('blur', function() {
+                    if (this.value && !validateEmail(this.value)) {
+                        this.classList.add('border-red-500');
+                        this.classList.remove('border-green-500');
+                    } else if (this.value) {
+                        this.classList.add('border-green-500');
+                        this.classList.remove('border-red-500');
+                    }
+                });
+            }
+            
+            if (phoneInput) {
+                phoneInput.addEventListener('blur', function() {
+                    if (this.value && !validatePhone(this.value)) {
+                        this.classList.add('border-red-500');
+                        this.classList.remove('border-green-500');
+                    } else if (this.value) {
+                        this.classList.add('border-green-500');
+                        this.classList.remove('border-red-500');
+                    }
+                });
+            }
+        });
+
+        // Carousel Functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const totalSlides = slides.length;
+        const carouselTrack = document.querySelector('.carousel-track');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const indicators = document.querySelectorAll('.carousel-indicator');
+
+        function updateCarousel() {
+            if (carouselTrack) {
+                carouselTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+                
+                // Update indicators
+                indicators.forEach((indicator, index) => {
+                    if (index === currentSlide) {
+                        indicator.classList.remove('bg-gray-300');
+                        indicator.classList.add('bg-green-600');
+                    } else {
+                        indicator.classList.remove('bg-green-600');
+                        indicator.classList.add('bg-gray-300');
+                    }
+                });
+            }
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+        }
+
+        function goToSlide(slideIndex) {
+            currentSlide = slideIndex;
+            updateCarousel();
+        }
+
+        // Event listeners for carousel controls
+        if (nextBtn) {
+            nextBtn.addEventListener('click', nextSlide);
+        }
+        
+        if (prevBtn) {
+            prevBtn.addEventListener('click', prevSlide);
+        }
+
+        // Event listeners for indicators
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => goToSlide(index));
+        });
+
+        // Auto-play carousel
+        let autoPlayInterval;
+        function startAutoPlay() {
+            autoPlayInterval = setInterval(nextSlide, 5000); // Change slide every 5 seconds
+        }
+
+        function stopAutoPlay() {
+            clearInterval(autoPlayInterval);
+        }
+
+        // Start auto-play when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            startAutoPlay();
+            
+            // Pause auto-play on hover
+            const carouselContainer = document.querySelector('.carousel-container');
+            if (carouselContainer) {
+                carouselContainer.addEventListener('mouseenter', stopAutoPlay);
+                carouselContainer.addEventListener('mouseleave', startAutoPlay);
+            }
+        });
+
+        // Handle window resize
+        window.addEventListener('resize', function() {
+            // Close mobile menu on resize to desktop
+            if (window.innerWidth > 768 && mobileMenu) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // WhatsApp Loading Screen functionality
+        function showWhatsAppLoader() {
+            const loader = document.getElementById('whatsappLoader');
+            const loaderContent = loader.querySelector('div > div');
+            
+            loader.classList.remove('hidden');
+            
+            // Trigger the scale animation
+            setTimeout(() => {
+                loaderContent.classList.remove('scale-0');
+                loaderContent.classList.add('scale-100');
+            }, 100);
+            
+            // Hide loader and open WhatsApp after 2 seconds
+            setTimeout(() => {
+                loaderContent.classList.remove('scale-100');
+                loaderContent.classList.add('scale-0');
+                
+                setTimeout(() => {
+                    loader.classList.add('hidden');
+                    window.open('https://wa.me/971547547544', '_blank');
+                }, 300);
+            }, 2000);
+        }
+
+        // Add click event listeners to all WhatsApp links
+        document.addEventListener('DOMContentLoaded', function() {
+            const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+            whatsappLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    showWhatsAppLoader();
+                });
+            });
+
+            // Initialize language popup
+            showLanguagePopup();
+            
+            // Initialize language toggle
+            initializeLanguageToggle();
+        });
+
+        // Custom Translation System
+        const translations = {
+            'en': {
+                'company-name': 'SANcotec',
+                'tagline': 'One Call Covers It All',
+                'nav-home': 'Home',
+                'nav-preview': 'Preview',
+                'nav-pricing': 'Pricing',
+                'nav-services': 'Services',
+                'nav-about': 'About',
+                'nav-contact': 'Contact',
+                'call-now': 'Call Now',
+                'whatsapp': 'WhatsApp',
+                'english': 'English',
+                'arabic': 'العربية',
+                'choose-language': 'Choose Your Language',
+                'select-language': 'Select your preferred language',
+                'translating': 'Translating...',
+                'hero-title': 'Professional Cleaning Services in Dubai',
+                'hero-subtitle': 'Transform your space with our premium cleaning solutions. Trusted by thousands of homes and businesses across Dubai.',
+                'book-now': 'Book Now',
+                'starting-price': 'Starting from 35 AED/hour',
+                'available-247': '24/7',
+                'available': 'Available',
+                'rating': '4.9★',
+                'rating-text': 'Rating',
+                'clients': '10K+',
+                'clients-text': 'Clients',
+                'instant-booking': 'Instant Booking',
+                'same-day': 'Same-day cleaning available',
+                'verified': 'Verified',
+                'per-hour': 'per hour',
+                'minimum': 'minimum',
+                'service': 'service',
+                'licensed': 'Licensed & insured professional cleaners',
+                'no-hidden-fees': 'No hidden fees, transparent pricing',
+                'residential-commercial': 'Residential & commercial properties across Dubai',
+                'secure-booking': 'Secure WhatsApp confirmation',
+                'quick-reply': 'Reply in under 5 minutes',
+                'visual-results': 'Visual Results',
+                'work-preview': 'Our Work Preview',
+                'preview-description': 'A cinematic look at the real transformations we deliver for homes and businesses across Dubai.',
+                'deep-clean': 'Professional Deep Cleaning',
+                'deep-clean-desc': 'Transforming high-traffic spaces into spotless, healthy environments with meticulous attention to detail.',
+                'expert-results': 'Expert Cleaning Results',
+                'expert-results-desc': 'Polished, hotel-standard finishes that leave every surface fresh, bright, and ready to impress.',
+                'projects-completed': '500+',
+                'projects-completed-text': 'Projects Completed',
+                'client-satisfaction': '98%',
+                'client-satisfaction-text': 'Client Satisfaction',
+                'service-available': '24/7',
+                'service-available-text': 'Service Available',
+                'average-rating': '5★',
+                'average-rating-text': 'Average Rating',
+                'transparent-pricing': 'Transparent Pricing',
+                'pricing-description': 'No hidden fees. Quality service at competitive rates. Choose the perfect plan for your needs.',
+                'without-materials': 'Without Materials',
+                'with-materials': 'With Materials',
+                'professional-equipment': 'Professional cleaning equipment',
+                'trained-staff': 'Trained cleaning staff',
+                'flexible-scheduling': 'Flexible scheduling',
+                'same-day-service': 'Same day service available',
+                'all-equipment': 'All equipment included',
+                'premium-materials': 'Premium cleaning materials',
+                'eco-friendly': 'Eco-friendly products',
+                'book-without-materials': 'Book Without Materials',
+                'book-with-materials': 'Book With Materials',
+                'why-choose-us': 'Why choose us',
+                'why-choose-sancotec': 'Why Choose SANcotec?',
+                'about-description': 'With over 10 years of excellence in Dubai\'s cleaning industry, SANcotec has built a reputation for quality, reliability, and customer satisfaction.',
+                'certified-professionals': 'Certified Professionals',
+                'certified-desc': 'Trained and background-checked cleaning experts',
+                'call-us': 'Call Us',
+                'whatsapp-us': 'WhatsApp Us',
+                'email': 'Email',
+                'email-address': 'shamalalnassim1@gmail.com',
+                'quick-response': 'Quick Response',
+                'service-areas': 'Service Areas',
+                'all-dubai': 'All Dubai Emirates',
+                'residential-commercial-text': 'Residential & Commercial',
+                'instagram': 'Instagram',
+                'instagram-handle': '@sancotec_dubai',
+                'follow-us': 'Follow Us',
+                'minimum-booking': 'Minimum Booking',
+                'minimum-booking-desc': '2 Hours for All Services',
+                'starting-from': 'Starting from 35 AED/hour',
+                'complete-cleaning': 'Complete cleaning solution with supplies',
+                'priority-scheduling': 'Priority scheduling',
+                'booking-requirements': 'Booking Requirements',
+                'without-materials-desc': '2-hour minimum booking at 35 AED/hour',
+                'with-materials-desc': '2-hour minimum booking at 40 AED/hour',
+                'our-services': 'Our Premium Services',
+                'services-description': 'Comprehensive cleaning solutions tailored to your specific needs with unmatched quality and attention to detail.',
+                'residential-cleaning': 'Residential Cleaning',
+                'residential-desc': 'Complete home cleaning solutions including deep cleaning, regular maintenance, and move-in/move-out services.',
+                'deep-cleaning': 'Deep Cleaning',
+                'kitchen-bathroom': 'Kitchen & Bathroom',
+                'carpet-upholstery': 'Carpet & Upholstery',
+                'move-in-out': 'Move-in/Move-out',
+                'commercial-cleaning': 'Commercial Cleaning',
+                'commercial-desc': 'Professional cleaning services for offices, retail spaces, and commercial properties with flexible scheduling.',
+                'office-cleaning': 'Office Cleaning',
+                'retail-spaces': 'Retail Spaces',
+                'post-construction': 'Post-Construction',
+                'deep-cleaning-service': 'Deep Cleaning Service',
+                'deep-cleaning-service-desc': 'Intensive cleaning service for detailed restoration of your space to pristine condition.',
+                'baseboards-corners': 'Baseboards & Corners',
+                'windows-doors': 'Windows & Doors',
+                'heavy-appliances': 'Heavy Appliances',
+                'window-cleaning': 'Window Cleaning',
+                'book-residential': 'Book Residential Service',
+                'book-commercial': 'Book Commercial Service',
+                'industrial-cleaning': 'Industrial Cleaning',
+                'specialized-services': 'Specialized Services',
+                'specialized-desc': 'Specialized cleaning solutions including pest control, disinfection, and maintenance services.',
+                'pest-control': 'Pest Control',
+                'disinfection': 'Disinfection',
+                'maintenance': 'Maintenance',
+                'book-specialized': 'Book Specialized Service',
+                'floor-polishing': 'Floor Polishing',
+                'facade-cleaning': 'Facade Cleaning',
+                'fully-insured': 'Fully Insured',
+                'insurance-desc': 'Complete insurance coverage for peace of mind',
+                'eco-desc': 'Green cleaning products safe for your family',
+                'on-time-service': 'On-Time Service',
+                'on-time-desc': 'Punctual and reliable cleaning services',
+                'testimonials-title': 'What Our Clients Say',
+                'testimonials-desc': 'Trusted by hundreds of satisfied customers across Dubai',
+                'contact-title': 'Get Your Free Quote Today',
+                'contact-subtitle': 'Contact us for a free consultation and quote',
+                'full-name': 'Full Name',
+                'phone-number': 'Phone Number',
+                'service-type': 'Service Type',
+                'preferred-datetime': 'Preferred Date & Time',
+                'message': 'Message',
+                'send-message': 'Send Message',
+                'other': 'Other'
+            },
+            ar: {
+                'company-name': 'سانكوتك',
+                'tagline': 'مكالمة واحدة تغطي الكل',
+                'nav-home': 'الرئيسية',
+                'nav-preview': 'معاينة',
+                'nav-pricing': 'الأسعار',
+                'nav-services': 'الخدمات',
+                'nav-about': 'من نحن',
+                'nav-contact': 'اتصل بنا',
+                'call-now': 'اتصل الآن',
+                'whatsapp': 'واتساب',
+                'english': 'English',
+                'arabic': 'العربية',
+                'choose-language': 'اختر لغتك',
+                'select-language': 'اختر لغتك المفضلة',
+                'translating': 'جاري الترجمة...',
+                'hero-title': 'خدمات التنظيف الاحترافية في دبي',
+                'hero-subtitle': 'حول مساحتك مع حلول التنظيف المتميزة. موثوق من آلاف المنازل والشركات في جميع أنحاء دبي.',
+                'book-now': 'احجز الآن',
+                'starting-price': 'تبدأ من 35 درهم إماراتي/ساعة',
+                'available-247': '24/7',
+                'available': 'متاح',
+                'rating': '4.9★',
+                'rating-text': 'تقييم',
+                'clients': '10 آلاف+',
+                'clients-text': 'عملاء',
+                'instant-booking': 'حجز فوري',
+                'same-day': 'التنظيف في نفس اليوم متاح',
+                'verified': 'موثق',
+                'per-hour': 'في الساعة',
+                'minimum': 'أدنى',
+                'service': 'خدمة',
+                'licensed': 'منظفون محترفون مرخصون ومؤمن عليهم',
+                'no-hidden-fees': 'لا توجد رسوم خفية، أسعار شفافة',
+                'residential-commercial': 'عقارات سكنية وتجارية في جميع أنحاء دبي',
+                'secure-booking': 'تأكيد آمن عبر واتساب',
+                'quick-reply': 'رد في أقل من 5 دقائق',
+                'visual-results': 'النتائج المرئية',
+                'work-preview': 'معاينة أعمالنا',
+                'preview-description': 'نظرة سينمائية على التحولات الحقيقية التي نقدمها للمنازل والشركات في جميع أنحاء دبي.',
+                'deep-clean': 'تنظيف عميق احترافي',
+                'deep-clean-desc': 'تحويل المساحات عالية الحركة إلى بيئات نظيفة وصحية مع اهتمام دقيق بالتفاصيل.',
+                'expert-results': 'نتائج تنظيف الخبراء',
+                'expert-results-desc': 'تشطيبات على مستوى الفنادق تترك كل سطح منعش ومشرق وجاهز للإعجاب.',
+                'projects-completed': '500+',
+                'projects-completed-text': 'المشاريع المكتملة',
+                'client-satisfaction': '98%',
+                'client-satisfaction-text': 'رضا العملاء',
+                'service-available': '24/7',
+                'service-available-text': 'الخدمة متاحة',
+                'average-rating': '5★',
+                'average-rating-text': 'متوسط التقييم',
+                'transparent-pricing': 'أسعار شفافة',
+                'pricing-description': 'لا توجد رسوم خفية. خدمة عالية الجودة بأسعار تنافسية. اختر الخطة المثالية لاحتياجاتك.',
+                'without-materials': 'بدون مواد',
+                'with-materials': 'مع مواد',
+                'professional-equipment': 'معدات تنظيف احترافية',
+                'trained-staff': 'موظفون مدربون',
+                'flexible-scheduling': 'جدولة مرنة',
+                'same-day-service': 'خدمة في نفس اليوم متاحة',
+                'all-equipment': 'جميع المعدات متضمنة',
+                'premium-materials': 'مواد تنظيف متميزة',
+                'eco-friendly': 'منتجات صديقة للبيئة',
+                'book-without-materials': 'احجز بدون مواد',
+                'book-with-materials': 'احجز مع مواد',
+                'why-choose-us': 'لماذا تختارنا',
+                'why-choose-sancotec': 'لماذا تختار سانكوتك؟',
+                'about-description': 'مع أكثر من 10 سنوات من التميز في صناعة التنظيف في دبي، بنيت سانكوتك سمعة للجودة والموثوقية ورضا العملاء.',
+                'certified-professionals': 'محترفون معتمدون',
+                'certified-desc': 'خبراء تنظيف مدربون وتتم فحص خلفياتهم',
+                'call-us': 'اتصل بنا',
+                'whatsapp-us': 'واتسابنا',
+                'email': 'البريد الإلكتروني',
+                'email-address': 'shamalalnassim1@gmail.com',
+                'quick-response': 'رد سريع',
+                'service-areas': 'مناطق الخدمة',
+                'all-dubai': 'جميع إمارات دبي',
+                'residential-commercial-text': 'سكني وتجاري',
+                'instagram': 'انستغرام',
+                'instagram-handle': '@sancotec_dubai',
+                'follow-us': 'تابعنا',
+                'minimum-booking': 'الحد الأدنى للحجز',
+                'minimum-booking-desc': 'ساعتان لجميع الخدمات',
+                'starting-from': 'تبدأ من 35 درهم إماراتي/ساعة',
+                'complete-cleaning': 'حل تنظيف كامل مع المستلزمات',
+                'priority-scheduling': 'جدولة أولوية',
+                'booking-requirements': 'متطلبات الحجز',
+                'without-materials-desc': 'الحد الأدنى للحجز ساعتان بسعر 35 درهم إماراتي/ساعة',
+                'with-materials-desc': 'الحد الأدنى للحجز ساعتان بسعر 40 درهم إماراتي/ساعة',
+                'our-services': 'خدماتنا المتميزة',
+                'services-description': 'حلول تنظيف شاملة مصممة خصيصاً لاحتياجاتك مع جودة لا مثيل لها واهتمام بالتفاصيل.',
+                'residential-cleaning': 'التنظيف السكني',
+                'residential-desc': 'حلول تنظيف منزلية شاملة تشمل التنظيف العميق، الصيانة الدورية، وخدمات الدخول والخروج.',
+                'deep-cleaning': 'تنظيف عميق',
+                'kitchen-bathroom': 'المطبخ والحمام',
+                'carpet-upholstery': 'السجاد والأثاث المنجد',
+                'move-in-out': 'الدخول والخروج',
+                'commercial-cleaning': 'التنظيف التجاري',
+                'commercial-desc': 'خدمات تنظيف احترافية للمكاتب، المساحات التجارية، والم properties التجارية مع جدولة مرنة.',
+                'office-cleaning': 'تنظيف المكاتب',
+                'retail-spaces': 'المساحات التجارية',
+                'post-construction': 'ما بعد البناء',
+                'deep-cleaning-service': 'خدمة التنظيف العميق',
+                'deep-cleaning-service-desc': 'خدمة تنظيف مكثفة لاستعادة مساحتك بالتفصيل إلى حالتها الأصلية النظيفة.',
+                'baseboards-corners': 'القوائم والزوايا',
+                'windows-doors': 'النوافذ والأبواب',
+                'heavy-appliances': 'الأجهزة الثقيلة',
+                'window-cleaning': 'تنظيف النوافذ',
+                'book-residential': 'احجز خدمة سكنية',
+                'book-commercial': 'احجز خدمة تجارية',
+                'industrial-cleaning': 'التنظيف الصناعي',
+                'specialized-services': 'خدمات متخصصة',
+                'specialized-desc': 'حلول تنظيف متخصصة تشمل مكافحة الآفات، التعقيم، وخدمات الصيانة.',
+                'pest-control': 'مكافحة الآفات',
+                'disinfection': 'التعقيم',
+                'maintenance': 'الصيانة',
+                'book-specialized': 'احجز خدمة متخصصة',
+                'floor-polishing': 'تلميع الأرضيات',
+                'facade-cleaning': 'تنظيف الواجهات',
+                'fully-insured': 'مؤمن بالكامل',
+                'insurance-desc': 'تأمين شامل لراحة البال',
+                'eco-desc': 'منتجات تنظيف صديقة للبيئة آمنة لعائلتك',
+                'on-time-service': 'خدمة في الوقت المحدد',
+                'on-time-desc': 'خدمات تنظيف دقيقة وموثوقة',
+                'testimonials-title': 'ماذا يقول عملاؤنا',
+                'testimonials-desc': 'موثوق من مئات العملاء الراضين في جميع أنحاء دبي',
+                'contact-title': 'احصل على عرض مجاني اليوم',
+                'contact-subtitle': 'اتصل بنا للحصول على استشارة وعرض مجاني',
+                'full-name': 'الاسم الكامل',
+                'phone-number': 'رقم الهاتف',
+                'service-type': 'نوع الخدمة',
+                'preferred-datetime': 'التاريخ والوقت المفضل',
+                'message': 'الرسالة',
+                'send-message': 'إرسال رسالة',
+                'other': 'أخرى'
+            }
+        };
+
+        // Apply translation function
+        function applyTranslation(lang) {
+            const loadingIndicator = document.getElementById('translationLoading');
+            const translationText = document.getElementById('translationText');
+            
+            // Show loading indicator
+            loadingIndicator.style.display = 'block';
+            translationText.textContent = translations[lang]['translating'];
+            
+            // Change page direction
+            if (lang === 'ar') {
+                document.documentElement.setAttribute('dir', 'rtl');
+                document.documentElement.setAttribute('lang', 'ar');
+            } else {
+                document.documentElement.setAttribute('dir', 'ltr');
+                document.documentElement.setAttribute('lang', 'en');
+            }
+            
+            // Apply translations with delay for effect
+            setTimeout(() => {
+                const elements = document.querySelectorAll('[data-translate]');
+                elements.forEach(element => {
+                    const key = element.getAttribute('data-translate');
+                    if (translations[lang][key]) {
+                        element.textContent = translations[lang][key];
+                    }
+                });
+                
+                // Hide loading indicator
+                loadingIndicator.style.display = 'none';
+                
+                // Save language preference
+                localStorage.setItem('selectedLanguage', lang);
+            }, 800);
+        }
+
+        // Language selection popup functionality
+        function showLanguagePopup() {
+            const popup = document.getElementById('languagePopup');
+            const popupContent = popup.querySelector('div > div');
+            
+            setTimeout(() => {
+                popupContent.classList.remove('scale-0');
+                popupContent.classList.add('scale-100');
+            }, 500);
+        }
+
+        function selectLanguage(lang) {
+            const popup = document.getElementById('languagePopup');
+            const popupContent = popup.querySelector('div > div');
+            
+            popupContent.classList.remove('scale-100');
+            popupContent.classList.add('scale-0');
+            
+            setTimeout(() => {
+                popup.classList.add('hidden');
+                applyTranslation(lang);
+                updateLanguageDisplay(lang);
+            }, 300);
+        }
+
+        function updateLanguageDisplay(lang) {
+            const currentLangSpan = document.getElementById('currentLang');
+            const mobileCurrentLangSpan = document.getElementById('mobileCurrentLang');
+            
+            if (currentLangSpan) {
+                currentLangSpan.textContent = lang.toUpperCase();
+            }
+            if (mobileCurrentLangSpan) {
+                mobileCurrentLangSpan.textContent = lang.toUpperCase();
+            }
+        }
+
+        // Mobile language menu functions
+        function toggleMobileLanguageMenu() {
+            const mobileLanguageMenu = document.getElementById('mobileLanguageMenu');
+            if (mobileLanguageMenu) {
+                mobileLanguageMenu.classList.toggle('hidden');
+            }
+        }
+
+        function closeMobileLanguageMenu() {
+            const mobileLanguageMenu = document.getElementById('mobileLanguageMenu');
+            if (mobileLanguageMenu) {
+                mobileLanguageMenu.classList.add('hidden');
+            }
+        }
+
+        // Language toggle functionality
+        function initializeLanguageToggle() {
+            const toggle = document.getElementById('languageToggle');
+            const menu = document.getElementById('languageMenu');
+            
+            if (toggle && menu) {
+                toggle.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    menu.classList.toggle('hidden');
+                });
+                
+                document.addEventListener('click', function() {
+                    menu.classList.add('hidden');
+                });
+            }
+            
+            // Load saved language preference
+            const savedLanguage = localStorage.getItem('selectedLanguage');
+            if (savedLanguage) {
+                updateLanguageDisplay(savedLanguage);
+            }
+        }
+
+        function changeLanguage(lang) {
+            applyTranslation(lang);
+            updateLanguageDisplay(lang);
+            document.getElementById('languageMenu').classList.add('hidden');
+        }
+
+        // Security features - Disable right-click, inspect, and view source
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            return false;
+        });
+
+        document.addEventListener('keydown', function(e) {
+            // Disable F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U
+            if (e.keyCode === 123 || // F12
+                (e.ctrlKey && e.shiftKey && (e.keyCode === 73 || e.keyCode === 74)) || // Ctrl+Shift+I/J
+                (e.ctrlKey && e.keyCode === 85)) { // Ctrl+U
+                e.preventDefault();
+                return false;
+            }
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+            return false;
+        });
+
+        // Disable drag
+        document.addEventListener('dragstart', function(e) {
+            e.preventDefault();
+            return false;
+        });
+
+        // Console warning
+        console.clear();
+        console.log('%c⚠️ WARNING! ⚠️', 'color: red; font-size: 30px; font-weight: bold;');
+        console.log('%cThis is a private website. Unauthorized access is prohibited.', 'color: red; font-size: 16px;');
+        console.log('%cAll activities are being monitored.', 'color: red; font-size: 16px;');
+    </script>
+
+    <!-- WhatsApp Loading Screen -->
+    <div id="whatsappLoader" class="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded-2xl p-8 max-w-sm mx-4 text-center transform scale-0 transition-transform duration-300">
+            <div class="mb-4">
+                <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto animate-pulse">
+                    <i class="fab fa-whatsapp text-white text-2xl"></i>
+                </div>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Connecting to WhatsApp</h3>
+            <p class="text-gray-600 mb-4">hi,how are you? i want to book your service!</p>
+            <div class="flex justify-center space-x-2">
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-bounce" style="animation-delay: 0s;"></div>
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-bounce" style="animation-delay: 0.2s;"></div>
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-bounce" style="animation-delay: 0.4s;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Language Selection Popup -->
+    <div id="languagePopup" class="fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md mx-4 text-center transform scale-0 transition-transform duration-300">
+            <div class="mb-6">
+                <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-blue-500 rounded-full flex items-center justify-center mx-auto animate-pulse">
+                    <i class="fas fa-globe text-white text-3xl"></i>
+                </div>
+            </div>
+            <h2 class="text-2xl font-bold text-gray-800 mb-3" data-translate="choose-language">Choose Your Language</h2>
+            <p class="text-gray-600 mb-8" data-translate="select-language">اختر لغتك المفضلة / Select your preferred language</p>
+            <div class="space-y-3">
+                <button onclick="selectLanguage('en')" class="w-full bg-gradient-to-r from-blue-500 to-blue-600 text-white py-4 rounded-xl font-semibold hover:from-blue-600 hover:to-blue-700 transition transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-flag-usa mr-3"></i><span data-translate="english">English</span>
+                </button>
+                <button onclick="selectLanguage('ar')" class="w-full bg-gradient-to-r from-green-500 to-green-600 text-white py-4 rounded-xl font-semibold hover:from-green-600 hover:to-green-700 transition transform hover:scale-105 shadow-lg">
+                    <i class="fas fa-moon mr-3"></i><span data-translate="arabic">العربية</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Translate Element (Hidden) -->
+    <div id="google_translate_element" style="display: none;"></div>
+    
+    <!-- Translation Loading Indicator -->
+    <div id="translationLoading" class="translation-loading">
+        <i class="fas fa-spinner fa-spin mr-3"></i>
+        <span id="translationText">Translating...</span>
+    </div>
+</body>
+</html>
